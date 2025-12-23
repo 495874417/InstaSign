@@ -52,7 +52,7 @@
 </head>
 <body>
     <h1>Política de privacidad</h1>
-    <p class="update-time">Última actualización: 18 de diciembre de 2025</p>
+    <p class="update-time">Última actualización: 23 de diciembre de 2025</p>
 
     <p>
         Gracias por utilizar <strong>InstaSign</strong> (en adelante, la "Aplicación").
@@ -99,6 +99,24 @@
             la Aplicación, tras obtener su consentimiento para usar la cámara, captura y almacena localmente imágenes de su rostro (para mantener una base de datos facial local)
             y genera, también localmente, datos de características faciales basados en dichas imágenes, que se utilizan para comparaciones faciales y verificación de identidad.
             <br><strong>Estas imágenes faciales y datos de características faciales se procesan y almacenan únicamente en su dispositivo y no se suben a ningún servidor</strong>.
+            <br><br>
+            <strong>Explicación detallada de la recopilación de datos faciales:</strong>
+            <ul>
+                <li><strong>Tipos de datos faciales recopilados:</strong>
+                    <ul>
+                        <li>Imágenes faciales: Capturadas cuando registra un rostro en la base de datos facial local, toma fotos para el fichaje o selecciona fotos de su biblioteca de fotos. Estas imágenes se utilizan para mantener y actualizar la base de datos facial local.</li>
+                        <li>Vectores de características biométricas: Representaciones matemáticas (vectores de características) extraídas de imágenes faciales mediante algoritmos de reconocimiento facial. Estos vectores de características se utilizan para la verificación de identidad y la comparación facial, y no pueden utilizarse para reconstruir la imagen facial original.</li>
+                    </ul>
+                </li>
+                <li><strong>Escenarios de recopilación:</strong> Los datos faciales solo se recopilan en los siguientes escenarios:
+                    <ul>
+                        <li>Cuando registra activamente un rostro en la base de datos facial local (tomando una foto o seleccionando de la biblioteca de fotos)</li>
+                        <li>Cuando realiza un fichaje mediante reconocimiento facial utilizando video en tiempo real, foto de la cámara o selección de la biblioteca de fotos</li>
+                        <li>Cuando importa imágenes faciales a través de la función de importación de Excel/CSV</li>
+                    </ul>
+                </li>
+                <li><strong>Ubicación del procesamiento:</strong> Todo el procesamiento de datos faciales (incluida la detección facial, la extracción de características y la comparación) se realiza completamente en su dispositivo. Ningún dato facial se transmite a través de la red ni se procesa en servidores externos.</li>
+            </ul>
         </li>
         <li>
             <strong>2.3 Información de registros de asistencia</strong>: Incluye, entre otros, la hora de fichaje, el resultado del fichaje (éxito o fallo) y la información de turnos.
@@ -126,6 +144,34 @@
     <p>
         <strong>Toda la utilización de su información se lleva a cabo exclusivamente en su dispositivo; sus datos personales no se suben a ningún servidor</strong>.
     </p>
+    
+    <p><strong>Explicación detallada de cómo se utilizan los datos faciales:</strong></p>
+    <ul>
+        <li><strong>Escenarios de uso específicos:</strong>
+            <ul>
+                <li><strong>Fichaje por video en tiempo real:</strong> Cuando utiliza la función de fichaje por video en tiempo real, la Aplicación detecta continuamente rostros en el flujo de video, extrae características faciales y las compara con rostros en la base de datos facial local para identificar y verificar la identidad.</li>
+                <li><strong>Fichaje por foto:</strong> Cuando toma una foto para el fichaje, la Aplicación detecta rostros en la foto, extrae características faciales y las compara con la base de datos facial local.</li>
+                <li><strong>Fichaje desde la biblioteca de fotos:</strong> Cuando selecciona una foto de su biblioteca de fotos para el fichaje, la Aplicación realiza la detección y comparación facial en la foto seleccionada.</li>
+            </ul>
+        </li>
+        <li><strong>Flujo de procesamiento de datos:</strong>
+            <ul>
+                <li><strong>Detección facial:</strong> La Aplicación utiliza algoritmos de detección facial para identificar y localizar rostros en imágenes o fotogramas de video.</li>
+                <li><strong>Extracción de características:</strong> Para cada rostro detectado, la Aplicación extrae un vector de características biométricas (una representación matemática) que representa de forma única las características del rostro.</li>
+                <li><strong>Comparación de similitud:</strong> El vector de características extraído se compara con vectores de características almacenados en la base de datos facial local para calcular puntuaciones de similitud.</li>
+                <li><strong>Verificación de identidad:</strong> Si la puntuación de similitud supera un umbral, el rostro se compara con una persona en la base de datos y se genera un registro de asistencia.</li>
+            </ul>
+        </li>
+        <li><strong>Usos para los que los datos faciales NO se utilizan:</strong>
+            <ul>
+                <li>Los datos faciales NO se utilizan para análisis, entrenamiento de modelos de aprendizaje automático o mejora de algoritmos.</li>
+                <li>Los datos faciales NO se utilizan para fines publicitarios o de marketing.</li>
+                <li>Los datos faciales NO se utilizan para ningún otro fin comercial.</li>
+                <li>Los datos faciales NO se transmiten a través de la red ni se utilizan para ningún fin que requiera transmisión de red.</li>
+                <li>Los datos faciales NO se comparten con terceros, servicios de análisis o servicios externos.</li>
+            </ul>
+        </li>
+    </ul>
 
     <h2>4. Uso de permisos</h2>
     <p>Para ofrecer determinadas funciones, la Aplicación puede solicitar los siguientes permisos del sistema en tiempo de ejecución.

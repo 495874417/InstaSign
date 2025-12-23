@@ -52,7 +52,7 @@
 </head>
 <body>
     <h1>Informativa sulla privacy</h1>
-    <p class="update-time">Ultimo aggiornamento: 18 dicembre 2025</p>
+    <p class="update-time">Ultimo aggiornamento: 23 dicembre 2025</p>
 
     <p>
         Grazie per aver scelto <strong>InstaSign</strong> (di seguito, "App").
@@ -101,6 +101,24 @@
             utilizzati per il confronto facciale e la verifica dell'identità.
             <br><strong>Tali immagini del volto e dati di caratteristiche facciali vengono elaborati e conservati esclusivamente sul dispositivo
             e non vengono caricati su alcun server</strong>.
+            <br><br>
+            <strong>Spiegazione dettagliata della raccolta dei dati facciali:</strong>
+            <ul>
+                <li><strong>Tipi di dati facciali raccolti:</strong>
+                    <ul>
+                        <li>Immagini del volto: Acquisite quando si registra un volto nel database facciale locale, si scattano foto per il check-in o si selezionano foto dalla libreria fotografica. Queste immagini sono utilizzate per mantenere e aggiornare il database facciale locale.</li>
+                        <li>Vettori di caratteristiche biometriche: Rappresentazioni matematiche (vettori di caratteristiche) estratte dalle immagini del volto utilizzando algoritmi di riconoscimento facciale. Questi vettori di caratteristiche sono utilizzati per la verifica dell'identità e il confronto facciale e non possono essere utilizzati per ricostruire l'immagine del volto originale.</li>
+                    </ul>
+                </li>
+                <li><strong>Scenari di raccolta:</strong> I dati facciali vengono raccolti solo nei seguenti scenari:
+                    <ul>
+                        <li>Quando si registra attivamente un volto nel database facciale locale (scattando una foto o selezionando dalla libreria fotografica)</li>
+                        <li>Quando si esegue un check-in tramite riconoscimento facciale utilizzando video in tempo reale, foto della fotocamera o selezione dalla libreria fotografica</li>
+                        <li>Quando si importano immagini del volto tramite la funzione di importazione Excel/CSV</li>
+                    </ul>
+                </li>
+                <li><strong>Posizione dell'elaborazione:</strong> Tutta l'elaborazione dei dati facciali (inclusa la rilevazione facciale, l'estrazione delle caratteristiche e il confronto) avviene completamente sul dispositivo. Nessun dato facciale viene trasmesso tramite la rete o elaborato su server esterni.</li>
+            </ul>
         </li>
         <li>
             <strong>2.3 Dati relativi alla presenza</strong>: includono, tra l'altro, l'orario di registrazione, l'esito della registrazione (successo/fallimento) e le informazioni sui turni.
@@ -127,6 +145,34 @@
     <p>
         <strong>Tutte le operazioni di utilizzo dei dati avvengono esclusivamente sul dispositivo; i dati personali non vengono inviati a server remoti</strong>.
     </p>
+    
+    <p><strong>Spiegazione dettagliata di come vengono utilizzati i dati facciali:</strong></p>
+    <ul>
+        <li><strong>Scenari di utilizzo specifici:</strong>
+            <ul>
+                <li><strong>Check-in video in tempo reale:</strong> Quando si utilizza la funzione di check-in video in tempo reale, l'App rileva continuamente i volti nel flusso video, estrae le caratteristiche facciali e le confronta con i volti nel database facciale locale per identificare e verificare l'identità.</li>
+                <li><strong>Check-in tramite foto:</strong> Quando si scatta una foto per il check-in, l'App rileva i volti nella foto, estrae le caratteristiche facciali e le confronta con il database facciale locale.</li>
+                <li><strong>Check-in dalla libreria fotografica:</strong> Quando si seleziona una foto dalla libreria fotografica per il check-in, l'App esegue la rilevazione e il confronto facciale sulla foto selezionata.</li>
+            </ul>
+        </li>
+        <li><strong>Flusso di elaborazione dei dati:</strong>
+            <ul>
+                <li><strong>Rilevazione facciale:</strong> L'App utilizza algoritmi di rilevazione facciale per identificare e localizzare i volti nelle immagini o nei fotogrammi video.</li>
+                <li><strong>Estrazione delle caratteristiche:</strong> Per ogni volto rilevato, l'App estrae un vettore di caratteristiche biometriche (una rappresentazione matematica) che rappresenta in modo univoco le caratteristiche del volto.</li>
+                <li><strong>Confronto di similarità:</strong> Il vettore di caratteristiche estratto viene confrontato con i vettori di caratteristiche memorizzati nel database facciale locale per calcolare i punteggi di similarità.</li>
+                <li><strong>Verifica dell'identità:</strong> Se il punteggio di similarità supera una soglia, il volto viene confrontato con una persona nel database e viene generato un record di presenza.</li>
+            </ul>
+        </li>
+        <li><strong>Utilizzi per i quali i dati facciali NON vengono utilizzati:</strong>
+            <ul>
+                <li>I dati facciali NON vengono utilizzati per analisi, addestramento di modelli di machine learning o miglioramento di algoritmi.</li>
+                <li>I dati facciali NON vengono utilizzati per scopi pubblicitari o di marketing.</li>
+                <li>I dati facciali NON vengono utilizzati per altri scopi commerciali.</li>
+                <li>I dati facciali NON vengono trasmessi tramite la rete o utilizzati per scopi che richiedono trasmissione di rete.</li>
+                <li>I dati facciali NON vengono condivisi con terze parti, servizi di analisi o servizi esterni.</li>
+            </ul>
+        </li>
+    </ul>
 
     <h2>4. Uso delle autorizzazioni</h2>
     <p>Per fornire determinate funzionalità, l'App può richiedere le seguenti autorizzazioni di sistema durante l'esecuzione.

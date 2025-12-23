@@ -52,7 +52,7 @@
 </head>
 <body>
     <h1>Política de Privacidade</h1>
-    <p class="update-time">Última atualização: 18 de dezembro de 2025</p>
+    <p class="update-time">Última atualização: 23 de dezembro de 2025</p>
 
     <p>
         Obrigado por utilizar o <strong>InstaSign</strong> (doravante, o "Aplicativo").
@@ -101,6 +101,24 @@
             que são utilizados para comparação facial e verificação de identidade.
             <br><strong>Essas imagens faciais e dados de características faciais são processados e armazenados apenas no seu dispositivo
             e não são enviados para nenhum servidor</strong>.
+            <br><br>
+            <strong>Explicação detalhada da coleta de dados faciais:</strong>
+            <ul>
+                <li><strong>Tipos de dados faciais coletados:</strong>
+                    <ul>
+                        <li>Imagens faciais: Capturadas quando você registra um rosto na base de dados facial local, tira fotos para registro de ponto ou seleciona fotos da sua biblioteca de fotos. Essas imagens são utilizadas para manter e atualizar a base de dados facial local.</li>
+                        <li>Vetores de características biométricas: Representações matemáticas (vetores de características) extraídas de imagens faciais usando algoritmos de reconhecimento facial. Esses vetores de características são utilizados para verificação de identidade e correspondência facial e não podem ser utilizados para reconstruir a imagem facial original.</li>
+                    </ul>
+                </li>
+                <li><strong>Cenários de coleta:</strong> Os dados faciais são coletados apenas nos seguintes cenários:
+                    <ul>
+                        <li>Quando você registra ativamente um rosto na base de dados facial local (tirando uma foto ou selecionando da biblioteca de fotos)</li>
+                        <li>Quando você realiza um registro de ponto por reconhecimento facial usando vídeo em tempo real, foto da câmera ou seleção da biblioteca de fotos</li>
+                        <li>Quando você importa imagens faciais através da função de importação Excel/CSV</li>
+                    </ul>
+                </li>
+                <li><strong>Localização do processamento:</strong> Todo o processamento de dados faciais (incluindo detecção facial, extração de características e correspondência) ocorre completamente no seu dispositivo. Nenhum dado facial é transmitido pela rede ou processado em servidores externos.</li>
+            </ul>
         </li>
         <li>
             <strong>2.3 Informações de registros de presença</strong>: Incluem, entre outras, o horário de registro de ponto, o resultado do registro (sucesso/falha) e informações de turno.
@@ -127,6 +145,34 @@
     <p>
         <strong>Toda utilização dos seus dados é feita exclusivamente no seu dispositivo; os dados pessoais não são enviados para servidores remotos</strong>.
     </p>
+    
+    <p><strong>Explicação detalhada de como os dados faciais são utilizados:</strong></p>
+    <ul>
+        <li><strong>Cenários de uso específicos:</strong>
+            <ul>
+                <li><strong>Registro de ponto por vídeo em tempo real:</strong> Quando você utiliza a funcionalidade de registro de ponto por vídeo em tempo real, o Aplicativo detecta continuamente rostos no fluxo de vídeo, extrai características faciais e as compara com rostos na base de dados facial local para identificar e verificar a identidade.</li>
+                <li><strong>Registro de ponto por foto:</strong> Quando você tira uma foto para registro de ponto, o Aplicativo detecta rostos na foto, extrai características faciais e os corresponde com a base de dados facial local.</li>
+                <li><strong>Registro de ponto da biblioteca de fotos:</strong> Quando você seleciona uma foto da sua biblioteca de fotos para registro de ponto, o Aplicativo realiza detecção e correspondência facial na foto selecionada.</li>
+            </ul>
+        </li>
+        <li><strong>Fluxo de processamento de dados:</strong>
+            <ul>
+                <li><strong>Detecção facial:</strong> O Aplicativo utiliza algoritmos de detecção facial para identificar e localizar rostos em imagens ou quadros de vídeo.</li>
+                <li><strong>Extração de características:</strong> Para cada rosto detectado, o Aplicativo extrai um vetor de características biométricas (uma representação matemática) que representa de forma única as características do rosto.</li>
+                <li><strong>Comparação de similaridade:</strong> O vetor de características extraído é comparado com vetores de características armazenados na base de dados facial local para calcular pontuações de similaridade.</li>
+                <li><strong>Verificação de identidade:</strong> Se a pontuação de similaridade exceder um limiar, o rosto é correspondido a uma pessoa na base de dados e um registro de presença é gerado.</li>
+            </ul>
+        </li>
+        <li><strong>Usos para os quais os dados faciais NÃO são utilizados:</strong>
+            <ul>
+                <li>Os dados faciais NÃO são utilizados para análise, treinamento de modelos de aprendizado de máquina ou melhoria de algoritmos.</li>
+                <li>Os dados faciais NÃO são utilizados para fins publicitários ou de marketing.</li>
+                <li>Os dados faciais NÃO são utilizados para outros fins comerciais.</li>
+                <li>Os dados faciais NÃO são transmitidos pela rede ou utilizados para fins que requerem transmissão de rede.</li>
+                <li>Os dados faciais NÃO são compartilhados com terceiros, serviços de análise ou serviços externos.</li>
+            </ul>
+        </li>
+    </ul>
 
     <h2>4. Uso de permissões</h2>
     <p>Para fornecer determinadas funcionalidades, o Aplicativo pode solicitar as seguintes permissões de sistema em tempo de execução.

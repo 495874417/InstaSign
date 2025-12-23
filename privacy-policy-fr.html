@@ -52,7 +52,7 @@
 </head>
 <body>
     <h1>Politique de confidentialité</h1>
-    <p class="update-time">Dernière mise à jour : 18 décembre 2025</p>
+    <p class="update-time">Dernière mise à jour : 23 décembre 2025</p>
 
     <p>
         Merci d'utiliser <strong>InstaSign</strong> (ci-après « l'Application »).
@@ -100,6 +100,24 @@
             capture et enregistre localement des images de votre visage (afin de maintenir une base de données faciale locale), puis génère localement
             des données de caractéristiques faciales à partir de ces images, utilisées pour la comparaison faciale et la vérification d'identité.
             <br><strong>Ces images faciales et données de caractéristiques faciales sont traitées et stockées uniquement sur votre appareil et ne sont pas téléchargées vers un serveur</strong>.
+            <br><br>
+            <strong>Explication détaillée de la collecte des données faciales :</strong>
+            <ul>
+                <li><strong>Types de données faciales collectées :</strong>
+                    <ul>
+                        <li>Images faciales : Capturées lorsque vous enregistrez un visage dans la base de données faciale locale, prenez des photos pour le pointage ou sélectionnez des photos dans votre bibliothèque de photos. Ces images sont utilisées pour maintenir et mettre à jour la base de données faciale locale.</li>
+                        <li>Vecteurs de caractéristiques biométriques : Représentations mathématiques (vecteurs de caractéristiques) extraites des images faciales à l'aide d'algorithmes de reconnaissance faciale. Ces vecteurs de caractéristiques sont utilisés pour la vérification d'identité et la correspondance faciale, et ne peuvent pas être utilisés pour reconstruire l'image faciale originale.</li>
+                    </ul>
+                </li>
+                <li><strong>Scénarios de collecte :</strong> Les données faciales ne sont collectées que dans les scénarios suivants :
+                    <ul>
+                        <li>Lorsque vous enregistrez activement un visage dans la base de données faciale locale (en prenant une photo ou en sélectionnant dans la bibliothèque de photos)</li>
+                        <li>Lorsque vous effectuez un pointage par reconnaissance faciale en utilisant la vidéo en temps réel, une photo de la caméra ou une sélection de la bibliothèque de photos</li>
+                        <li>Lorsque vous importez des images faciales via la fonction d'importation Excel/CSV</li>
+                    </ul>
+                </li>
+                <li><strong>Emplacement du traitement :</strong> Tout le traitement des données faciales (y compris la détection faciale, l'extraction des caractéristiques et la correspondance) se produit entièrement sur votre appareil. Aucune donnée faciale n'est transmise via le réseau ou traitée sur des serveurs externes.</li>
+            </ul>
         </li>
         <li>
             <strong>2.3 Données de présence</strong> : Cela inclut notamment l'heure de pointage, le résultat du pointage (succès/échec) et les informations de planning.
@@ -126,6 +144,34 @@
     <p>
         <strong>Toute utilisation de vos données a lieu exclusivement sur votre appareil ; aucune donnée personnelle n'est transmise à un serveur</strong>.
     </p>
+    
+    <p><strong>Explication détaillée de l'utilisation des données faciales :</strong></p>
+    <ul>
+        <li><strong>Scénarios d'utilisation spécifiques :</strong>
+            <ul>
+                <li><strong>Pointage vidéo en temps réel :</strong> Lorsque vous utilisez la fonctionnalité de pointage vidéo en temps réel, l'Application détecte continuellement les visages dans le flux vidéo, extrait les caractéristiques faciales et les compare avec les visages de la base de données faciale locale pour identifier et vérifier l'identité.</li>
+                <li><strong>Pointage par photo :</strong> Lorsque vous prenez une photo pour le pointage, l'Application détecte les visages dans la photo, extrait les caractéristiques faciales et les fait correspondre avec la base de données faciale locale.</li>
+                <li><strong>Pointage depuis la bibliothèque de photos :</strong> Lorsque vous sélectionnez une photo de votre bibliothèque de photos pour le pointage, l'Application effectue la détection et la correspondance faciales sur la photo sélectionnée.</li>
+            </ul>
+        </li>
+        <li><strong>Flux de traitement des données :</strong>
+            <ul>
+                <li><strong>Détection faciale :</strong> L'Application utilise des algorithmes de détection faciale pour identifier et localiser les visages dans les images ou les trames vidéo.</li>
+                <li><strong>Extraction des caractéristiques :</strong> Pour chaque visage détecté, l'Application extrait un vecteur de caractéristiques biométriques (une représentation mathématique) qui représente de manière unique les caractéristiques du visage.</li>
+                <li><strong>Comparaison de similarité :</strong> Le vecteur de caractéristiques extrait est comparé avec les vecteurs de caractéristiques stockés dans la base de données faciale locale pour calculer les scores de similarité.</li>
+                <li><strong>Vérification d'identité :</strong> Si le score de similarité dépasse un seuil, le visage est associé à une personne dans la base de données et un enregistrement de présence est généré.</li>
+            </ul>
+        </li>
+        <li><strong>Utilisations pour lesquelles les données faciales ne sont PAS utilisées :</strong>
+            <ul>
+                <li>Les données faciales ne sont PAS utilisées pour l'analyse, l'entraînement de modèles d'apprentissage automatique ou l'amélioration d'algorithmes.</li>
+                <li>Les données faciales ne sont PAS utilisées à des fins publicitaires ou marketing.</li>
+                <li>Les données faciales ne sont PAS utilisées à d'autres fins commerciales.</li>
+                <li>Les données faciales ne sont PAS transmises via le réseau ou utilisées à des fins nécessitant une transmission réseau.</li>
+                <li>Les données faciales ne sont PAS partagées avec des tiers, des services d'analyse ou des services externes.</li>
+            </ul>
+        </li>
+    </ul>
 
     <h2>4. Utilisation des autorisations</h2>
     <p>Pour fournir certaines fonctionnalités, l'Application peut demander les autorisations système suivantes au moment de l'exécution.

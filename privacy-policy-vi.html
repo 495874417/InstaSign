@@ -52,7 +52,7 @@
 </head>
 <body>
     <h1>Chính sách quyền riêng tư</h1>
-    <p class="update-time">Cập nhật lần cuối: 18/12/2025</p>
+    <p class="update-time">Cập nhật lần cuối: 23/12/2025</p>
 
     <p>
         Cảm ơn bạn đã sử dụng <strong>InstaSign</strong> (sau đây gọi là "Ứng dụng").
@@ -102,6 +102,24 @@
             dữ liệu này được sử dụng cho việc so sánh và xác minh danh tính cục bộ.
             <br><strong>Các hình ảnh khuôn mặt và dữ liệu đặc trưng khuôn mặt này chỉ được xử lý và lưu trữ trên thiết bị của bạn,
             và không được tải lên bất kỳ máy chủ nào</strong>.
+            <br><br>
+            <strong>Giải thích chi tiết về việc thu thập dữ liệu khuôn mặt:</strong>
+            <ul>
+                <li><strong>Các loại dữ liệu khuôn mặt được thu thập:</strong>
+                    <ul>
+                        <li>Hình ảnh khuôn mặt: Được chụp khi bạn đăng ký khuôn mặt trong cơ sở dữ liệu khuôn mặt cục bộ, chụp ảnh để chấm công hoặc chọn ảnh từ thư viện ảnh của bạn. Những hình ảnh này được sử dụng để duy trì và cập nhật cơ sở dữ liệu khuôn mặt cục bộ.</li>
+                        <li>Vectơ đặc trưng sinh trắc học: Các biểu diễn toán học (vectơ đặc trưng) được trích xuất từ hình ảnh khuôn mặt bằng cách sử dụng thuật toán nhận diện khuôn mặt. Các vectơ đặc trưng này được sử dụng để xác minh danh tính và khớp khuôn mặt, và không thể được sử dụng để tái tạo hình ảnh khuôn mặt gốc.</li>
+                    </ul>
+                </li>
+                <li><strong>Các tình huống thu thập:</strong> Dữ liệu khuôn mặt chỉ được thu thập trong các tình huống sau:
+                    <ul>
+                        <li>Khi bạn chủ động đăng ký khuôn mặt trong cơ sở dữ liệu khuôn mặt cục bộ (bằng cách chụp ảnh hoặc chọn từ thư viện ảnh)</li>
+                        <li>Khi bạn thực hiện chấm công bằng nhận diện khuôn mặt sử dụng video thời gian thực, ảnh từ camera hoặc lựa chọn từ thư viện ảnh</li>
+                        <li>Khi bạn nhập hình ảnh khuôn mặt thông qua chức năng nhập Excel/CSV</li>
+                    </ul>
+                </li>
+                <li><strong>Vị trí xử lý:</strong> Toàn bộ quá trình xử lý dữ liệu khuôn mặt (bao gồm phát hiện khuôn mặt, trích xuất đặc trưng và khớp) diễn ra hoàn toàn trên thiết bị của bạn. Không có dữ liệu khuôn mặt nào được truyền qua mạng hoặc được xử lý trên các máy chủ bên ngoài.</li>
+            </ul>
         </li>
         <li>
             <strong>2.3 Thông tin chấm công</strong>: Bao gồm, nhưng không giới hạn ở, thời gian chấm công, kết quả chấm công (thành công/thất bại) và thông tin ca làm việc.
@@ -128,6 +146,34 @@
     <p>
         <strong>Toàn bộ quá trình sử dụng thông tin đều diễn ra trên thiết bị của bạn; thông tin cá nhân của bạn không được chuyển lên bất kỳ máy chủ nào</strong>.
     </p>
+    
+    <p><strong>Giải thích chi tiết về cách sử dụng dữ liệu khuôn mặt:</strong></p>
+    <ul>
+        <li><strong>Các tình huống sử dụng cụ thể:</strong>
+            <ul>
+                <li><strong>Chấm công bằng video thời gian thực:</strong> Khi bạn sử dụng chức năng chấm công bằng video thời gian thực, Ứng dụng liên tục phát hiện khuôn mặt trong luồng video, trích xuất đặc trưng khuôn mặt và so sánh chúng với khuôn mặt trong cơ sở dữ liệu khuôn mặt cục bộ để xác định và xác minh danh tính.</li>
+                <li><strong>Chấm công bằng ảnh:</strong> Khi bạn chụp ảnh để chấm công, Ứng dụng phát hiện khuôn mặt trong ảnh, trích xuất đặc trưng khuôn mặt và khớp chúng với cơ sở dữ liệu khuôn mặt cục bộ.</li>
+                <li><strong>Chấm công từ thư viện ảnh:</strong> Khi bạn chọn ảnh từ thư viện ảnh của mình để chấm công, Ứng dụng thực hiện phát hiện và khớp khuôn mặt trên ảnh đã chọn.</li>
+            </ul>
+        </li>
+        <li><strong>Quy trình xử lý dữ liệu:</strong>
+            <ul>
+                <li><strong>Phát hiện khuôn mặt:</strong> Ứng dụng sử dụng thuật toán phát hiện khuôn mặt để xác định và định vị khuôn mặt trong hình ảnh hoặc khung hình video.</li>
+                <li><strong>Trích xuất đặc trưng:</strong> Đối với mỗi khuôn mặt được phát hiện, Ứng dụng trích xuất một vectơ đặc trưng sinh trắc học (một biểu diễn toán học) đại diện duy nhất cho các đặc trưng của khuôn mặt.</li>
+                <li><strong>So sánh độ tương đồng:</strong> Vectơ đặc trưng được trích xuất được so sánh với các vectơ đặc trưng được lưu trữ trong cơ sở dữ liệu khuôn mặt cục bộ để tính điểm độ tương đồng.</li>
+                <li><strong>Xác minh danh tính:</strong> Nếu điểm độ tương đồng vượt quá ngưỡng, khuôn mặt được khớp với một người trong cơ sở dữ liệu và một bản ghi chấm công được tạo ra.</li>
+            </ul>
+        </li>
+        <li><strong>Các mục đích mà dữ liệu khuôn mặt KHÔNG được sử dụng:</strong>
+            <ul>
+                <li>Dữ liệu khuôn mặt KHÔNG được sử dụng để phân tích, huấn luyện mô hình machine learning hoặc cải thiện thuật toán.</li>
+                <li>Dữ liệu khuôn mặt KHÔNG được sử dụng cho mục đích quảng cáo hoặc tiếp thị.</li>
+                <li>Dữ liệu khuôn mặt KHÔNG được sử dụng cho bất kỳ mục đích thương mại nào khác.</li>
+                <li>Dữ liệu khuôn mặt KHÔNG được truyền qua mạng hoặc được sử dụng cho bất kỳ mục đích nào yêu cầu truyền mạng.</li>
+                <li>Dữ liệu khuôn mặt KHÔNG được chia sẻ với bên thứ ba, dịch vụ phân tích hoặc dịch vụ bên ngoài.</li>
+            </ul>
+        </li>
+    </ul>
 
     <h2>4. Sử dụng quyền truy cập (Permissions)</h2>
     <p>Để cung cấp một số chức năng nhất định, Ứng dụng có thể yêu cầu các quyền truy cập hệ thống sau trong quá trình hoạt động.

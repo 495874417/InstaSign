@@ -52,7 +52,7 @@
 </head>
 <body>
     <h1>Datenschutzerklärung</h1>
-    <p class="update-time">Letzte Aktualisierung: 18. Dezember 2025</p>
+    <p class="update-time">Letzte Aktualisierung: 23. Dezember 2025</p>
 
     <p>
         Willkommen bei <strong>InstaSign</strong> (nachfolgend „App“ genannt). Wir nehmen den Schutz Ihrer personenbezogenen Daten und Ihrer Privatsphäre sehr ernst.
@@ -94,6 +94,24 @@
             erfasst die App nach Erteilung der Kameraberechtigung Ihr Gesicht als Bild und speichert dieses lokal (zur Pflege der lokalen Gesichtsdatenbank).
             Auf Basis dieser Bilder werden lokal auf Ihrem Gerät Gesichtserkennungsdaten erzeugt, die für lokale Gesichtserkennung und Identitätsprüfung genutzt werden.
             <br><strong>Diese Gesichtsbilder und Gesichtserkennungsdaten werden ausschließlich lokal auf Ihrem Gerät verarbeitet und gespeichert und nicht auf Server hochgeladen</strong>.
+            <br><br>
+            <strong>Detaillierte Erklärung zur Erfassung von Gesichtsdaten:</strong>
+            <ul>
+                <li><strong>Arten der erfassten Gesichtsdaten:</strong>
+                    <ul>
+                        <li>Gesichtsbilder: Erfasst, wenn Sie ein Gesicht in der lokalen Gesichtsdatenbank registrieren, Fotos für die Anwesenheitsbuchung aufnehmen oder Fotos aus Ihrer Fotobibliothek auswählen. Diese Bilder werden zur Pflege und Aktualisierung der lokalen Gesichtsdatenbank verwendet.</li>
+                        <li>Biometrische Merkmalsvektoren: Mathematische Darstellungen (Merkmalsvektoren), die aus Gesichtsbildern mithilfe von Gesichtserkennungsalgorithmen extrahiert werden. Diese Merkmalsvektoren werden für die Identitätsprüfung und Gesichtsabgleichung verwendet und können nicht zur Rekonstruktion des ursprünglichen Gesichtsbilds verwendet werden.</li>
+                    </ul>
+                </li>
+                <li><strong>Erfassungsszenarien:</strong> Gesichtsdaten werden nur in folgenden Szenarien erfasst:
+                    <ul>
+                        <li>Wenn Sie aktiv ein Gesicht in der lokalen Gesichtsdatenbank registrieren (durch Aufnahme eines Fotos oder Auswahl aus der Fotobibliothek)</li>
+                        <li>Wenn Sie eine Anwesenheitsbuchung per Gesichtserkennung mit Echtzeit-Video, Kamerafoto oder Auswahl aus der Fotobibliothek durchführen</li>
+                        <li>Wenn Sie Gesichtsbilder über die Excel/CSV-Importfunktion importieren</li>
+                    </ul>
+                </li>
+                <li><strong>Verarbeitungsort:</strong> Die gesamte Verarbeitung von Gesichtsdaten (einschließlich Gesichtserkennung, Merkmalsextraktion und Abgleichung) erfolgt vollständig auf Ihrem Gerät. Keine Gesichtsdaten werden über das Netzwerk übertragen oder auf externen Servern verarbeitet.</li>
+            </ul>
         </li>
         <li>
             <strong>2.3 Anwesenheitsdaten</strong>: Dazu gehören u. a. Buchungszeitpunkte, Buchungsergebnisse (erfolgreich/nicht erfolgreich) und Schichtinformationen.
@@ -119,6 +137,34 @@
     <p>
         <strong>Die Nutzung Ihrer Informationen erfolgt ausschließlich lokal auf Ihrem Gerät; eine Übermittlung personenbezogener Daten an Server findet nicht statt</strong>.
     </p>
+    
+    <p><strong>Detaillierte Erklärung zur Verwendung von Gesichtsdaten:</strong></p>
+    <ul>
+        <li><strong>Spezifische Verwendungsszenarien:</strong>
+            <ul>
+                <li><strong>Echtzeit-Video-Anwesenheitsbuchung:</strong> Wenn Sie die Echtzeit-Video-Anwesenheitsbuchung verwenden, erkennt die App kontinuierlich Gesichter im Videostream, extrahiert Gesichtsmerkmale und vergleicht sie mit Gesichtern in der lokalen Gesichtsdatenbank, um die Identität zu identifizieren und zu überprüfen.</li>
+                <li><strong>Foto-Anwesenheitsbuchung:</strong> Wenn Sie ein Foto für die Anwesenheitsbuchung aufnehmen, erkennt die App Gesichter im Foto, extrahiert Gesichtsmerkmale und gleicht sie mit der lokalen Gesichtsdatenbank ab.</li>
+                <li><strong>Fotobibliothek-Anwesenheitsbuchung:</strong> Wenn Sie ein Foto aus Ihrer Fotobibliothek für die Anwesenheitsbuchung auswählen, führt die App Gesichtserkennung und Abgleichung für das ausgewählte Foto durch.</li>
+            </ul>
+        </li>
+        <li><strong>Datenverarbeitungsablauf:</strong>
+            <ul>
+                <li><strong>Gesichtserkennung:</strong> Die App verwendet Gesichtserkennungsalgorithmen, um Gesichter in Bildern oder Videoframes zu identifizieren und zu lokalisieren.</li>
+                <li><strong>Merkmalsextraktion:</strong> Für jedes erkannte Gesicht extrahiert die App einen biometrischen Merkmalsvektor (eine mathematische Darstellung), der die Gesichtsmerkmale eindeutig repräsentiert.</li>
+                <li><strong>Ähnlichkeitsvergleich:</strong> Der extrahierte Merkmalsvektor wird mit in der lokalen Gesichtsdatenbank gespeicherten Merkmalsvektoren verglichen, um Ähnlichkeitswerte zu berechnen.</li>
+                <li><strong>Identitätsprüfung:</strong> Wenn der Ähnlichkeitswert einen Schwellenwert überschreitet, wird das Gesicht mit einer Person in der Datenbank abgeglichen und ein Anwesenheitsdatensatz wird erstellt.</li>
+            </ul>
+        </li>
+        <li><strong>Verwendungszwecke, für die Gesichtsdaten NICHT verwendet werden:</strong>
+            <ul>
+                <li>Gesichtsdaten werden NICHT für Analysen, das Training von Machine-Learning-Modellen oder die Verbesserung von Algorithmen verwendet.</li>
+                <li>Gesichtsdaten werden NICHT für Werbe- oder Marketingzwecke verwendet.</li>
+                <li>Gesichtsdaten werden NICHT für andere kommerzielle Zwecke verwendet.</li>
+                <li>Gesichtsdaten werden NICHT über das Netzwerk übertragen oder für Zwecke verwendet, die eine Netzwerkübertragung erfordern.</li>
+                <li>Gesichtsdaten werden NICHT mit Dritten, Analysediensten oder externen Diensten geteilt.</li>
+            </ul>
+        </li>
+    </ul>
 
     <h2>4. Verwendung von Berechtigungen</h2>
     <p>Um bestimmte Funktionen bereitzustellen, kann die App zur Laufzeit folgende Systemberechtigungen anfordern. Wenn Sie bestimmte Berechtigungen verweigern, funktionieren die zugehörigen Funktionen eventuell nicht ordnungsgemäß; andere, nicht von diesen Berechtigungen abhängige Funktionen bleiben jedoch nutzbar.</p>

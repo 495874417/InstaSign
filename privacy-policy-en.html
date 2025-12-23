@@ -52,7 +52,7 @@
 </head>
 <body>
     <h1>Privacy Policy</h1>
-    <p class="update-time">Last updated: 18 December 2025</p>
+    <p class="update-time">Last updated: 23 December 2025</p>
 
     <p>
         Welcome to <strong>InstaSign</strong> (hereinafter referred to as the "App"). We highly value the protection of your personal information and privacy.
@@ -92,6 +92,24 @@
             capture and locally store your face images (used to maintain the local face database), and locally generate face feature data based on these images
             for local face comparison and identity verification.
             <br><strong>These face images and face feature data are processed and stored only on your device and are not uploaded to any server</strong>.
+            <br><br>
+            <strong>Detailed explanation of face data collection:</strong>
+            <ul>
+                <li><strong>Types of face data collected:</strong>
+                    <ul>
+                        <li>Face images: Captured when you register a face in the local face database, take photos for check-in, or select photos from your photo library. These images are used to maintain and update the local face database.</li>
+                        <li>Biometric feature vectors: Mathematical representations (feature vectors) extracted from face images using face recognition algorithms. These feature vectors are used for identity verification and face matching, and cannot be used to reconstruct the original face image.</li>
+                    </ul>
+                </li>
+                <li><strong>Collection scenarios:</strong> Face data is collected only in the following scenarios:
+                    <ul>
+                        <li>When you actively register a face in the local face database (by taking a photo or selecting from photo library)</li>
+                        <li>When you perform face recognition check-in using real-time video, camera photo, or photo library selection</li>
+                        <li>When you import face images through Excel/CSV import function</li>
+                    </ul>
+                </li>
+                <li><strong>Processing location:</strong> All face data processing (including face detection, feature extraction, and matching) occurs entirely on your device. No face data is transmitted over the network or processed on external servers.</li>
+            </ul>
         </li>
         <li>
             <strong>2.3 Attendance record information</strong>: This includes check-in time, check-in result (success/failure), and shift information, etc.
@@ -117,6 +135,34 @@
     <p>
         <strong>All use of your information takes place locally on your device and does not involve uploading your personal information to any server</strong>.
     </p>
+    
+    <p><strong>Detailed explanation of how face data is used:</strong></p>
+    <ul>
+        <li><strong>Specific use scenarios:</strong>
+            <ul>
+                <li><strong>Real-time video check-in:</strong> When you use the real-time video check-in feature, the App continuously detects faces in the video stream, extracts face features, and compares them with faces in the local face database to identify and verify identity.</li>
+                <li><strong>Photo check-in:</strong> When you take a photo for check-in, the App detects faces in the photo, extracts face features, and matches them with the local face database.</li>
+                <li><strong>Photo library check-in:</strong> When you select a photo from your photo library for check-in, the App performs face detection and matching on the selected photo.</li>
+            </ul>
+        </li>
+        <li><strong>Data processing workflow:</strong>
+            <ul>
+                <li><strong>Face detection:</strong> The App uses face detection algorithms to identify and locate faces in images or video frames.</li>
+                <li><strong>Feature extraction:</strong> For each detected face, the App extracts a biometric feature vector (a mathematical representation) that uniquely represents the face's characteristics.</li>
+                <li><strong>Similarity comparison:</strong> The extracted feature vector is compared with feature vectors stored in the local face database to calculate similarity scores.</li>
+                <li><strong>Identity verification:</strong> If the similarity score exceeds a threshold, the face is matched to a person in the database, and an attendance record is generated.</li>
+            </ul>
+        </li>
+        <li><strong>What face data is NOT used for:</strong>
+            <ul>
+                <li>Face data is NOT used for analysis, training machine learning models, or improving algorithms.</li>
+                <li>Face data is NOT used for advertising or marketing purposes.</li>
+                <li>Face data is NOT used for any other commercial purposes.</li>
+                <li>Face data is NOT transmitted over the network or used for any purpose requiring network transmission.</li>
+                <li>Face data is NOT shared with third parties, analytics services, or any external services.</li>
+            </ul>
+        </li>
+    </ul>
 
     <h2>4. Permission Usage</h2>
     <p>To provide certain functions, we may request the following system permissions at runtime. If you refuse to grant certain permissions, the related features may not work properly, but you can continue to use other features that do not rely on those permissions.</p>
